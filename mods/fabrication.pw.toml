@@ -1,0 +1,13 @@
+name = "Fabrication"
+filename = "fabrication-3.6.6+1.21.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fc8497f9eb4c1ba267d4c8bc699f1f8cce7ccb63"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7554503
+project-id = 414445

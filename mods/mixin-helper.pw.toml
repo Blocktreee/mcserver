@@ -1,0 +1,13 @@
+name = "Mixin Helper"
+filename = "mixinhelper-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r6BhGlY3/versions/QO22h1nS/mixinhelper-1.1.2.jar"
+hash-format = "sha512"
+hash = "68bbd835d5833c49a17c541b81ece7e48c0ac4464747f333bbe661ab660ff566bda78fde7f72f858ff15b48573bc5c458b2e64f42e851870f79fad9bb796427a"
+
+[update]
+[update.modrinth]
+mod-id = "r6BhGlY3"
+version = "QO22h1nS"
