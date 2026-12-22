@@ -1,521 +1,629 @@
 hash-format = "sha256"
 
 [[files]]
-file = "Chunky-Fabric-1.4.23.jar"
-hash = "3412b170247dde7351e0945d857e713bedf6fae05ab300aa74d06ffbde0ca07e"
+file = "LICENSE"
 
 [[files]]
-file = "ChunkyBorder-1.2.18.jar"
-hash = "0a4066b36603e1d91fe7d11cce8e2eb066c668828889c866ce08d1baf469f351"
+file = "config/NCR-Client.json"
 
 [[files]]
-file = "Controlling-fabric-1.21.1-19.0.5.jar"
-hash = "c0150c5bfbc77f27b92f24a5a9c2edc462eba8c8f912635757c5deb3a0a93f8d"
+file = "config/bobby.conf"
 
 [[files]]
-file = "CraftTweaker-fabric-1.21.1-21.0.38.jar"
-hash = "0232ca9d69713f366eecec58838772848d969028b6bfe283cde86ac712ede361"
+file = "config/create-client.toml"
 
 [[files]]
-file = "Daisy-fabric-1.0.2-test.jar"
-hash = "d97bbf2deb22772b1b9d59c7d57b64dcca5eda7b22240de9a09679fb596cb9ba"
+file = "config/fabrication/features.ini"
 
 [[files]]
-file = "Debugify-1.21.1+1.1.jar"
-hash = "aa087f91939542c9de12260302e514222287e1c7f49b686e3e2a7fb034461c0e"
+file = "config/fabrication/item_despawn.ini"
 
 [[files]]
-file = "DistantHorizons-3.4.1-1.21.1.jar"
-hash = "8aa2776478dbd6b1a7c549efb09f2ced757dc22acdbc11a3893e7a402b2860d3"
+file = "config/item_obliterator.json5"
 
 [[files]]
-file = "EasyAnvils-v21.1.0-1.21.1-Fabric.jar"
-hash = "14e40cafffb4bbe878a3faa59022d0fd2658b5337656cb96f4925d42d10f2f2b"
+file = "config/lithium.properties"
 
 [[files]]
-file = "EasyMagic-v21.1.4-1.21.1-Fabric.jar"
-hash = "14b4837b5ec8cff7e7fdaa8f141498bfae7224a251c987fab77cee7ec55da157"
+file = "config/mixinhelper.json"
 
 [[files]]
-file = "EasyShulkerBoxes-v21.1.3-1.21.1-Fabric.jar"
-hash = "1d0ba05328632fb56dcfa33537b8d732c5f76e1364d2f8497bf11a09a81b5223"
+file = "config/modmenu.json"
 
 [[files]]
-file = "ExtremeSoundMuffler-3.57_Fabric-1.21.jar"
-hash = "1a7e03875fee38daaf5100606cc7da75c794e1098e6bf2f8edbc93b143462da1"
+file = "config/picturesign.json"
 
 [[files]]
-file = "FarmersDelight-1.21.1-3.3.6+refabricated.jar"
-hash = "c719a1e92f1e16f953265069afa9b5d52f2119b434e1f6e0ad4d7a1e449941dc"
+file = "config/quark-common.toml"
 
 [[files]]
-file = "FauxCustomEntityData-fabric-1.21.1-13.0.1.jar"
-hash = "788bc26585ab393c5b956e7a163d73643fa80c8b89b29bb266e8537b23b163ee"
+file = "config/supplementaries-common.json"
 
 [[files]]
-file = "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar"
-hash = "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1"
+file = "config/tectonic.json"
 
 [[files]]
-file = "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar"
-hash = "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5"
+file = "config/xaero/minimap/client.cfg"
 
 [[files]]
-file = "Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar"
-hash = "5cdeb21113f8055c9d3f47daf579b0672145f628a04c1c719aa77c703dbbf16c"
+file = "config/xaero/minimap/profiles/default.cfg"
 
 [[files]]
-file = "Jade-1.21.1-Fabric-15.10.6.jar"
-hash = "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a"
+file = "config/xaero/world-map/client.cfg"
 
 [[files]]
-file = "Kilt-21.1.19.jar"
-hash = "575cd6edfca064a2491281dad50805cb259808a5488b1cd99e8a1365a802108b"
+file = "mods/HexParty.pw.toml"
+metafile = true
 
 [[files]]
-file = "MouseTweaks-fabric-mc1.21-2.26.jar"
-hash = "3e9fa4800fafef616fbf1545d62f5898f55c83fbd4126ce2b48b5e0077243fc0"
+file = "mods/accessories.pw.toml"
+metafile = true
 
 [[files]]
-file = "Necronomicon-Fabric-1.6.0+1.21.jar"
-hash = "ca1c56e86cb1d7e0aa47e6841edcbef665aaec895e366c1fe0a980c4363f29e2"
+file = "mods/aero_cam_sync.pw.toml"
+metafile = true
 
 [[files]]
-file = "NoChatReports-FABRIC-1.21.1-v2.9.1.jar"
-hash = "413c3952cbbf641b492bb2e47763ed7e48d1d72db0863d9d2274a74ce5269849"
+file = "mods/aeronauticsvoidseas.pw.toml"
+metafile = true
 
 [[files]]
-file = "NoChatRestrictions-Fabric-MC1.21.11-v1.0.3.jar"
-hash = "3102b0d19ccc4cea3aeb57fef61b52e728ef8ea7ca4d0aaf560c2151b47fbc3f"
+file = "mods/anvil-player-heads.pw.toml"
+metafile = true
 
 [[files]]
-file = "Patchouli-1.21.1-93-FABRIC.jar"
-hash = "e47e08397078ad152a61fb95a5dfd4f86f3a3b8b21b131025d3adbfe96538c3a"
+file = "mods/appleskin.pw.toml"
+metafile = true
 
 [[files]]
-file = "Pehkui-3.8.3+1.14.4-1.21.jar"
-hash = "3129e6fd47062007c815eebd1bd6739a8ecceacf5de2f74b22cce0b75fada75b"
+file = "mods/architectury-api.pw.toml"
+metafile = true
 
 [[files]]
-file = "Quark-4.1-482.jar"
-hash = "0f69ce0d31caa4f31e1fa4959541120121e27c652cd2d954839af6b5162f0c70"
+file = "mods/armourers-workshop.pw.toml"
+metafile = true
 
 [[files]]
-file = "QuarkOddities-1.21.1.jar"
-hash = "c8db22ff8f57d9b60201c8fe87497d2890030373f7abc91a5ffcf8fa9245039c"
+file = "mods/auth-me.pw.toml"
+metafile = true
 
 [[files]]
-file = "Searchables-fabric-1.21.1-1.0.2.jar"
-hash = "0b58a40a41db4a4af4ef84475b0ea330be3b18fdcac2eca68ede46d9f4df3d76"
+file = "mods/bad-wither-no-cookie.pw.toml"
+metafile = true
 
 [[files]]
-file = "Slate_Work-3.1.0-hex-pre48.jar"
-hash = "668e6d7eaee829a3475307dc226f4ceebd449982a52b61b9799aed96c5c554bd"
+file = "mods/balm.pw.toml"
+metafile = true
 
 [[files]]
-file = "StackDeobfuscatorFabric-1.4.3+08e71cc.jar"
-hash = "335627367b8212c17e58978866874ede8d0d9a159053fbb38e56123fff83d0f9"
+file = "mods/blaha-replushed.pw.toml"
+metafile = true
 
 [[files]]
-file = "Stfu-2.9.1-1.21.1.jar"
-hash = "8c9306429c1a37fd02e4c26692656880891e248e0e7e48ea0cf64720c7e7ffe5"
+file = "mods/bobby.pw.toml"
+metafile = true
 
 [[files]]
-file = "Terralith_1.21.x_v2.6.2.jar"
-hash = "9cd4d402fde0f523e5b430ac8fd479ce05aea7a50fe0c8c26901f5f769272214"
+file = "mods/bottle-your-xp.pw.toml"
+metafile = true
 
 [[files]]
-file = "VS-Sable-HoseConnectors-0.1.8-1.21.1.jar"
-hash = "32bc4b03b086646185548925b4f4044054031df99d1368546186de64e5a71a63"
+file = "mods/cardinal-components-api.pw.toml"
+metafile = true
 
 [[files]]
-file = "Zeta-1.1-40.jar"
-hash = "4f17d1a2b9fd6d18ddb7697aa451db7fb154053b8648f79de279ae0d7e68a2fa"
+file = "mods/carpet-extra.pw.toml"
+metafile = true
 
 [[files]]
-file = "accessories-fabric-1.1.0-beta.54+1.21.1.jar"
-hash = "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a"
+file = "mods/carpet.pw.toml"
+metafile = true
 
 [[files]]
-file = "aero_cam_sync-1.3.6.jar"
-hash = "9cf4f2b8def02922b9ad10cbf1be444c998bb1dded8febe16d1745ae129eced6"
+file = "mods/cc-tweaked-fabric.pw.toml"
+metafile = true
 
 [[files]]
-file = "aeronauticsvoidseas-1.0.0-neoforge-1.21.1.jar"
-hash = "4455d47d2f27a3dcd25ffd1f525bdd6d440567e136f719a7cc8602d1e12586f5"
+file = "mods/cc-tweaked-forge.pw.toml"
+metafile = true
 
 [[files]]
-file = "appleskin-fabric-mc1.21-3.0.6.jar"
-hash = "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2"
+file = "mods/chunky.pw.toml"
+metafile = true
 
 [[files]]
-file = "architectury-13.0.11-fabric.jar"
-hash = "ab17d5c7d8d8c93cc713437ed426f0ff0d6f802a48fff0c579a9bd3aaa833efd"
+file = "mods/chunkyborder.pw.toml"
+metafile = true
 
 [[files]]
-file = "armourersworkshop-fabric-1.21.1-3.4.0-beta.3.jar"
-hash = "05fa596eb0e3e3c51516dfb6f818d18ce2d2c0a302e030f5dd1355690fe9a5c3"
+file = "mods/cloth-config.pw.toml"
+metafile = true
 
 [[files]]
-file = "authme-fabric-9.0.1+1.21.1.jar"
-hash = "b1a4bf4887a570e71769ad1411df0292bb6acc342264221b108eae9362b1cbcd"
+file = "mods/collective.pw.toml"
+metafile = true
 
 [[files]]
-file = "balm-fabric-1.21.1-21.0.67.jar"
-hash = "8384e1df572784dc969802cc75dd28a1c8f194bb2cb17aef4271c564e59b6d61"
+file = "mods/configurable.pw.toml"
+metafile = true
 
 [[files]]
-file = "blahaj-fabric-1.21.1-2.0.0.jar"
-hash = "5f202b796aa3dccaf012bc6cc5dac1887554a4cf3d813b7a1a4786051fa29f09"
+file = "mods/controlling.pw.toml"
+metafile = true
 
 [[files]]
-file = "bobby-5.2.4.1+mc1.21.jar"
-hash = "06db885914f6a4153ec2351e7b5485c984b2ba39ef2e06e867263734eda3796a"
+file = "mods/copycats.pw.toml"
+metafile = true
 
 [[files]]
-file = "bwncr-fabric-1.21.1-3.20.4.jar"
-hash = "1f248a55539d1222875ea242deeb9b9927e883594a17b23241a5297ec4fa9020"
+file = "mods/crafttweaker.pw.toml"
+metafile = true
 
 [[files]]
-file = "cardinal-components-api-6.1.3.jar"
-hash = "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2"
+file = "mods/create-additions-sable-compat.pw.toml"
+metafile = true
 
 [[files]]
-file = "cc-tweaked-1.21.1-fabric-1.121.0.jar"
-hash = "aefaa822cf4c7b035c4504ac36bdd5f52a81faf91ab3470ddbc571300d2eb077"
+file = "mods/create-aeronautics-dyeable-ropes.pw.toml"
+metafile = true
 
 [[files]]
-file = "cc-tweaked-1.21.1-forge-1.121.0.jar"
-hash = "bf8dd119701560ea60085cf8c1076d32ffc99a1be5f8b99f6f3b174a88a208f8"
+file = "mods/create-aeronautics-lift-patch.pw.toml"
+metafile = true
 
 [[files]]
-file = "cloth-config-15.0.140-fabric.jar"
-hash = "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f"
+file = "mods/create-aeronautics.pw.toml"
+metafile = true
 
 [[files]]
-file = "collective-1.21.1-8.84.jar"
-hash = "07643bff0f417b64ceb519303d9018c8754bfd456b5a745775578b39fb12c77d"
+file = "mods/create.pw.toml"
+metafile = true
 
 [[files]]
-file = "configurable-3.5.3+1.21.1-fabric.jar"
-hash = "d19d23c1acfc004782bd15c7282a6b7e4d462fab5c1882f73e239e1f921be60d"
+file = "mods/createaddition.pw.toml"
+metafile = true
 
 [[files]]
-file = "copycats-3.0.8+mc.1.21.1-neoforge.jar"
-hash = "f0655f3afac3829d3cda7782f2c64e935fdd7667dda137c108dc9055fc1e5c71"
+file = "mods/createschematicchecker.pw.toml"
+metafile = true
 
 [[files]]
-file = "create-1.21.1-6.0.10.jar"
-hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+file = "mods/cynosure.pw.toml"
+metafile = true
 
 [[files]]
-file = "create-aeronautics-bundled-1.21.1-1.3.1.jar"
-hash = "b531dbe1081ee354f6e47ba4e0443b9caa648dfb8c82013a591a20836245bd84"
+file = "mods/daisy.pw.toml"
+metafile = true
 
 [[files]]
-file = "create-aeronautics-lift-patch-1.1.0.jar"
-hash = "1c88ad4acec065ded70d991f4788a445b8dbe4b5493d28d62be346b5d7ea3b3e"
+file = "mods/deathlog.pw.toml"
+metafile = true
 
 [[files]]
-file = "createaddition-1.7.0.jar"
-hash = "c2fb25df2a47eb784997bccfea269aba01cff2399a0301c7483cd922e41c8929"
+file = "mods/debugify.pw.toml"
+metafile = true
 
 [[files]]
-file = "createschematicchecker-2.27.45-6.0-neoforge-1.21.1.jar"
-hash = "115794ab9e9293dcdbe0db05d5e4ffbb68fa8eaca16ca8f2a5ef36079d50d098"
+file = "mods/defaulted-hotkeys.pw.toml"
+metafile = true
 
 [[files]]
-file = "cynosure-1.0.7-fabric-1.21.1.jar"
-hash = "ff4c4667041399ac51e4e9901009bb39acf0302c3258918f6309d6c1721fad89"
+file = "mods/distanthorizons.pw.toml"
+metafile = true
 
 [[files]]
-file = "deathlog-0.4.1+1.21.jar"
-hash = "51894cecbecebf0240887ae692f1eaf4007d1d24008f6bd6f4dff033f0a02fb8"
+file = "mods/easy-anvils.pw.toml"
+metafile = true
 
 [[files]]
-file = "defaulted_hotkeys-2.1.1-1.21.8-fabric.jar"
-hash = "9c8349a09e696163714610417bfc5ad2293123d944e9356d46f26d0eeeb8ccf3"
+file = "mods/easy-magic.pw.toml"
+metafile = true
 
 [[files]]
-file = "dyeable_ropes-1.2.3.jar"
-hash = "6fd3eee08631b3ee67a3163c06d45d72fa35acac10a553e429ad052b8d3982ac"
+file = "mods/easy-shulker-boxes.pw.toml"
+metafile = true
 
 [[files]]
-file = "easy-villagers-neoforge-1.21.1-1.1.42.jar"
-hash = "fb3a77e4efea7eca99cbb6a9eb279bff54d52a9154e1cf1da36e03c66fd39d3b"
+file = "mods/easy-villagers.pw.toml"
+metafile = true
 
 [[files]]
-file = "embeddedcomputer-1.3.0.jar"
-hash = "3f2ad3df35ac418d5082f526db1e05e476973b9e4e2f6d96de0fb77e7e54fe9d"
+file = "mods/embeddedcomputer.pw.toml"
+metafile = true
 
 [[files]]
-file = "emi-1.1.24+1.21.1+fabric.jar"
-hash = "56ecd418e988cba23dd653d498309fd7b886265708253d5ca7a8fb621dcc5db4"
+file = "mods/emi.pw.toml"
+metafile = true
 
 [[files]]
-file = "entityculling-fabric-1.10.5-mc1.21.1.jar"
-hash = "cfb5491f5ed9609784cf3d6a926bef046ca80cb74c7856e6134335d7d0ce839e"
+file = "mods/entityculling.pw.toml"
+metafile = true
 
 [[files]]
-file = "estrogen-6.0.12+1.21.1-fabric.jar"
-hash = "3bd21da9c24260ca1964702ecb9355c738d2e02c0fad574dfda4704c59de968c"
+file = "mods/estrogen.pw.toml"
+metafile = true
 
 [[files]]
-file = "fabric-api-0.116.17+1.21.1.jar"
-hash = "79ac44b40780acbd884b34c50be1e39af682847e5f5cb3b1fddeeaa768dce800"
+file = "mods/extreme_sound_muffler.pw.toml"
+metafile = true
 
 [[files]]
-file = "fabric-carpet-1.21-1.4.147+v240613.jar"
-hash = "079fc8a4e073eb24b010ffcc588e59f93b984143e17d8ef19fbb0b6aff0f19d9"
+file = "mods/fabric-api.pw.toml"
+metafile = true
 
 [[files]]
-file = "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar"
-hash = "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9"
+file = "mods/fabric-language-kotlin.pw.toml"
+metafile = true
 
 [[files]]
-file = "fabrication-3.6.6+1.21.jar"
-hash = "260eaa07806d2b78eb1c6ec55a24a8d82d9c880f0606d5a5d4ffa0f5049f96a9"
+file = "mods/fabrication.pw.toml"
+metafile = true
 
 [[files]]
-file = "ferritecore-7.0.3-fabric.jar"
-hash = "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2"
+file = "mods/farmers-delight-refabricated.pw.toml"
+metafile = true
 
 [[files]]
-file = "figura-0.1.6+1.21.1-fabric-mc.jar"
-hash = "7b1278cadb52507abf6645955dcf3f92ec34bf9ea4a9a665c6a98423e2668628"
+file = "mods/fastback.pw.toml"
+metafile = true
 
 [[files]]
-file = "fishcasting-0.2.15-fabric-1.21.1.jar"
-hash = "45eff6ce6e47850418a7eeff5f3fe6b67e20877c6576379db5ba0c86220e4e2e"
+file = "mods/faux-custom-entity-data.pw.toml"
+metafile = true
 
 [[files]]
-file = "flashfreeze-fabric-0.4.1+1.21.1.jar"
-hash = "a9b4ca6d865484a4afcc49e2da04e5cf7866460ada0e546e7bbeb968602d6207"
+file = "mods/ferrite-core.pw.toml"
+metafile = true
 
 [[files]]
-file = "flywheel-fabric-1.21.1-1.0.6-beta-38.jar"
-hash = "2129f8debf0b503bd38f7ff16295a5c6393734d0eb3077e03806bf328434fa4e"
+file = "mods/figura.pw.toml"
+metafile = true
 
 [[files]]
-file = "fzzy_config-0.7.7+1.21.jar"
-hash = "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f"
+file = "mods/fishcasting.pw.toml"
+metafile = true
 
 [[files]]
-file = "hexal-0.3.1-NEOFORGE-DEVEL-pre-11.jar"
-hash = "53fd377567f0c6eb3f2d3193da6f32f68de34b76f6ecef475371cbf0848ad723"
+file = "mods/flashfreeze.pw.toml"
+metafile = true
 
 [[files]]
-file = "hexcasting-fabric-1.21.1-0.12.0-devel-pre-52.jar"
-hash = "607e5ba16fcb8fa574c8c42892f8ac7f7839bb5458ef6f4da365560e02207e1e"
+file = "mods/flywheel.pw.toml"
+metafile = true
 
 [[files]]
-file = "hextra-patterns-1.21-1.10.0+1.21.1-devel-pre-4-fabric-1.21.1.jar"
-hash = "11b1a85e01ad3764189f8db9cba298e80bb3af6300fd9e6537627f1d5fe9e4c2"
+file = "mods/forge-config-api-port.pw.toml"
+metafile = true
 
 [[files]]
-file = "inline-fabric-1.21.1-1.2.2.jar"
-hash = "1b4daafe39c6b3572b24f2fe64f4666649ea4f2573e4a6363999d5d97b4adb17"
+file = "mods/fzzy-config.pw.toml"
+metafile = true
 
 [[files]]
-file = "ioticblocks-fabric-1.0.2.jar"
-hash = "39013c7be7e7acf5c2036fbc20341390ec34143cfcc6bd60cf6b5e622c644594"
+file = "mods/hexal.pw.toml"
+metafile = true
 
 [[files]]
-file = "jei-1.21.1-fabric-19.43.0.393.jar"
-hash = "00ddcbb5c70a435f577e0e3ab9e357a386e2d04d2dc20888b736afc2917b73df"
+file = "mods/hexcassettes.pw.toml"
+metafile = true
 
 [[files]]
-file = "krypton-0.2.8.jar"
-hash = "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe"
+file = "mods/hexcasting-fabric-1.21.1-0.12.0-devel-pre-64.jar"
 
 [[files]]
-file = "kubejs-neoforge-2101.7.2-build.368.jar"
-hash = "01767bb677a9c4a8f318717c4c21bca7e7ef80995603403a551068a0e064e740"
+file = "mods/hextra.pw.toml"
+metafile = true
 
 [[files]]
-file = "lambdynamiclights-4.8.11+1.21.1.jar"
-hash = "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763"
+file = "mods/immediatelyfast.pw.toml"
+metafile = true
 
 [[files]]
-file = "lithium-fabric-0.15.4+mc1.21.1.jar"
-hash = "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa"
+file = "mods/inline.pw.toml"
+metafile = true
 
 [[files]]
-file = "lithostitched-1.8.1-fabric-21.1.jar"
-hash = "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1"
+file = "mods/ioticblocks.pw.toml"
+metafile = true
 
 [[files]]
-file = "lootr-fabric-1.21.1-1.11.38.127.jar"
-hash = "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d"
+file = "mods/item-obliterator.pw.toml"
+metafile = true
 
 [[files]]
-file = "mapsyncer-1.0.3-fabric-1.21.1-bugfix.jar"
-hash = "b1fe5132f0716840ac4e6abc20caecd03cd129dac4de22bdc6f89f52fbf86b0c"
+file = "mods/jade-sable-compat.pw.toml"
+metafile = true
 
 [[files]]
-file = "markdown_manual-1.3.1.jar"
-hash = "96b3afcec21fbbb9b6debf63dcf6fa2800988130bb8b41e3a391b9d0dde16597"
+file = "mods/jade.pw.toml"
+metafile = true
 
 [[files]]
-file = "material-beacons-1.0.2+1.21.1.jar"
-hash = "a323d5bdb5fa24b07a7d666696ba67d956f4c76aada6222e0fa37a1490fd8bf4"
+file = "mods/jei.pw.toml"
+metafile = true
 
 [[files]]
-file = "mixinhelper-1.1.2.jar"
-hash = "59230be9a3e6c1c25cb1d8d82bedb891ec6ebb7fc6311f4a8251cf1facbb50f1"
+file = "mods/jline4mcdsrv.pw.toml"
+metafile = true
 
 [[files]]
-file = "modernfix-fabric-5.25.1+mc1.21.1.jar"
-hash = "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c"
+file = "mods/kilt.pw.toml"
+metafile = true
 
 [[files]]
-file = "modmenu-11.0.5.jar"
-hash = "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5"
+file = "mods/krypton.pw.toml"
+metafile = true
 
 [[files]]
-file = "moonlight-1.21.1-3.8.2-fabric.jar"
-hash = "af228875ff11057536405b468864294540cbe28cbfdc9ace641435262a5e1e9c"
+file = "mods/kubejs.pw.toml"
+metafile = true
 
 [[files]]
-file = "moreculling-fabric-1.21.1-1.0.11.jar"
-hash = "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc"
+file = "mods/lambdynamiclights.pw.toml"
+metafile = true
 
 [[files]]
-file = "moreiotas-0.1.1-1.21.1-devel-pre-3.jar"
-hash = "b1f73f1b3d664197acff9d0790cf0f9b848edf4912301fa151a837e4533bca33"
+file = "mods/ledger.pw.toml"
+metafile = true
 
 [[files]]
-file = "neruina-3.3.5+1.21.1-fabric.jar"
-hash = "85e4fe58182f291eca901907913c1e735681a9ba4a82318900a3db77c828e3c5"
+file = "mods/lithium.pw.toml"
+metafile = true
 
 [[files]]
-file = "observable-5.4.4.jar"
-hash = "738ba288b0e5630f0c1bccaf04ba181205cbf98fb421c9d8a782e75d5f7e356e"
+file = "mods/lithostitched.pw.toml"
+metafile = true
 
 [[files]]
-file = "open-parties-and-claims-fabric-1.21.1-0.33.0.jar"
-hash = "3035a8d59e537db9beb7ca2f3a3d0e4e43e4561e01e40d59ae694334b9ad6d42"
+file = "mods/lootr.pw.toml"
+metafile = true
 
 [[files]]
-file = "owo-lib-0.13.0-alpha.15+1.21.jar"
-hash = "bf14fd85d3d360e5c1f8e4e2294a8b2ee5c0baf7f3788160473b6d217ef3816f"
+file = "mods/mapsyncer-for-xaeroworldmap.pw.toml"
+metafile = true
 
 [[files]]
-file = "particle_core-0.3.3+1.21.jar"
-hash = "e7cfef3eb16d5b73c00915a5f2b820d66555c23d13e0636125d7b07384a443e4"
+file = "mods/markdown-manual-renewed.pw.toml"
+metafile = true
 
 [[files]]
-file = "particlerain-4.0.3+1.21.1-fabric.jar"
-hash = "e4fdb1a0cd3d408d860c6e3b6aba1bc066f42f66d78ec32dbb492e66839e5e8c"
+file = "mods/material-beacons.pw.toml"
+metafile = true
 
 [[files]]
-file = "paucal-0.7.1-pre-27+1.21.1-fabric.jar"
-hash = "c51fbb1512afdd8ed4da93621066a8de04e2ab33c8f83f0f8ebba5922b84acf2"
+file = "mods/mixin-helper.pw.toml"
+metafile = true
 
 [[files]]
-file = "picturesign-fabric-2.0.1.jar"
-hash = "f3a386f92b2accd8789af8468b96dfb1ca514b2490b2549a26ee059bd4c2fb81"
+file = "mods/modernfix.pw.toml"
+metafile = true
 
 [[files]]
-file = "placeholder-api-2.4.2+1.21.jar"
-hash = "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443"
+file = "mods/modmenu.pw.toml"
+metafile = true
 
 [[files]]
-file = "puzzleslib-v21.1.66-mc1.21.1+fabric.jar"
-hash = "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab"
+file = "mods/moonlight.pw.toml"
+metafile = true
 
 [[files]]
-file = "resourcefullib-neoforge-1.21-3.0.12.jar"
-hash = "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261"
+file = "mods/moreculling.pw.toml"
+metafile = true
 
 [[files]]
-file = "rhino-2101.2.7-build.85.jar"
-hash = "e0e9b0e78edd380440266c0f4ea8d489dac851ef075a4566a66a6dae2f7bbb66"
+file = "mods/moreiotas.pw.toml"
+metafile = true
 
 [[files]]
-file = "sable-fabric-1.21.1-2.0.6.jar"
-hash = "72cb4a964cf9e096f0e35205d60fdba656c95b69fa5de98fa2ef48ea53728fc8"
+file = "mods/mouse-tweaks.pw.toml"
+metafile = true
 
 [[files]]
-file = "sable-neoforge-1.21.1-2.0.6.jar"
-hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+file = "mods/necronomicon.pw.toml"
+metafile = true
 
 [[files]]
-file = "sable_createaddition_compat-0.1.13.jar"
-hash = "67f1d87010c41b06dc280437b82dc7da85ffba03fa7d602b582565097be2259c"
+file = "mods/neruina.pw.toml"
+metafile = true
 
 [[files]]
-file = "sablejade-1.3.0.jar"
-hash = "f26e974115226d83ec363e3d327e739c87ded760d781ca0538181094eb4bb9a2"
+file = "mods/netherportalfix.pw.toml"
+metafile = true
 
 [[files]]
-file = "schematician-0.10.0.jar"
-hash = "9034f669c43458ee420ba1e45018f8b7efb1409c2bf2666f58277683951bd74c"
+file = "mods/no-chat-reports.pw.toml"
+metafile = true
 
 [[files]]
-file = "sim_copycats-1.3.2.jar"
-hash = "c0f1017f76118a283fcf0ebdd371c2f7bee2ac56b11c7459efdfa6a42fe9c5af"
+file = "mods/no-chat-restrictions.pw.toml"
+metafile = true
 
 [[files]]
-file = "sodium-fabric-0.8.13+mc1.21.1.jar"
-hash = "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d"
+file = "mods/observable.pw.toml"
+metafile = true
 
 [[files]]
-file = "spark-1.10.109-fabric.jar"
-hash = "fafc121ac53dab1c32e74b7a1cae47d54435ba4cbeeda1180dc96675a7757047"
+file = "mods/offlinecommands.pw.toml"
+metafile = true
 
 [[files]]
-file = "styled-chat-2.6.1+1.21.jar"
-hash = "28274eb6700f66b5a4f112da4f6760354c8bcc0297e1fbee4845759ca3fa5a11"
+file = "mods/open-parties-and-claims.pw.toml"
+metafile = true
 
 [[files]]
-file = "supplementaries-1.21.1-4.0.2-fabric.jar"
-hash = "ba03c34c2533e5bff3803b3134d73c82abba337d62de55e33479ec20f3dc5272"
+file = "mods/owo-lib.pw.toml"
+metafile = true
 
 [[files]]
-file = "suppsquared-fabric-1.21-1.2.18.jar"
-hash = "5cd9b4593a8abcaf6ca89dc980cce2c956bb61f22a02c2ef882f6453922a9188"
+file = "mods/particle-core.pw.toml"
+metafile = true
 
 [[files]]
-file = "tectonic-3.0.28-fabric-21.1.jar"
-hash = "d4e16f9fd714cd0dfd3d785fee5a7628a6f1addeaca2f0ce931ac504346cb3be"
+file = "mods/particle-rain.pw.toml"
+metafile = true
 
 [[files]]
-file = "tide-fabric-1.21.1-2.1.1.jar"
-hash = "498a5e8dda940866c9b0decadf7960724ef489fb49215b30f70c18d12f07b1c8"
+file = "mods/patchouli.pw.toml"
+metafile = true
 
 [[files]]
-file = "trinkets-3.10.0.jar"
-hash = "349fd2aa8930b232050ee5304db55e4ef738b017971afe7c84acd589a95fda2f"
+file = "mods/paucal.pw.toml"
+metafile = true
 
 [[files]]
-file = "watermedia-2.0.75.jar"
-hash = "a7f07c8d33036521c98e535bad0c17bcc886e7267331bdf1e3b25e3d24244437"
+file = "mods/pehkui.pw.toml"
+metafile = true
 
 [[files]]
-file = "watermedia_binaries-3.0.0-rc.4.jar"
-hash = "afa3abac51e6ec50ee129ba667b16aece076ff2cb61c92bc1bef267c4a191a9e"
+file = "mods/picturesign.pw.toml"
+metafile = true
 
 [[files]]
-file = "world-casting-fabric-1.21.1-0.0.1-8.jar"
-hash = "7ee0a97903e3c0be6693fbfab7b88c31cd922287a936a5551d79bb90f4da2ec2"
+file = "mods/placeholder-api.pw.toml"
+metafile = true
 
 [[files]]
-file = "xaerominimap-fabric-1.21.1-26.6.0.jar"
-hash = "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b"
+file = "mods/puzzles-lib.pw.toml"
+metafile = true
 
 [[files]]
-file = "xaeroworldmap-fabric-1.21.1-1.47.0.jar"
-hash = "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2"
+file = "mods/quark-oddities.pw.toml"
+metafile = true
 
 [[files]]
-file = "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar"
-hash = "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1"
+file = "mods/quark.pw.toml"
+metafile = true
 
 [[files]]
-file = "youre-in-grave-danger-fabric-2.4.18.jar"
-hash = "4ae15574b52062f1cb3524138cde0a8e2fe537061186a9e31c0847b423aafbf9"
+file = "mods/quick-access.pw.toml"
+metafile = true
 
 [[files]]
-file = "zRemove_SDL_Intro_v1.2.2.jar"
-hash = "7a20d74dc05270616eeb5f53f51ebf5d67b43c3a3fed7d745377ab70107641fe"
+file = "mods/remove-terralith-intro-message.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/sable-fabric.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/sable-forge.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/schematicians-goggles.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/shuttfup.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/simulated-copycats.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/slate-work.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/stackdeobf.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/styled-chat-2.6.1+1.21.jar"
+
+[[files]]
+file = "mods/styled-nicknames.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-squared.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/tide.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/trinkets.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/unloaded-activity.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/vs-hose-connectors.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/watermedia-binaries.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/watermedia.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/world-casting.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/yigd.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/zeta.pw.toml"
+metafile = true
+
+[[files]]
+file = "scripts/recipes/merge_phials.zs"
