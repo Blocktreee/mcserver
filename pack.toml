@@ -1,0 +1,13 @@
+name = "hexcasting server 2"
+author = "blocktree"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "705cddbde3a8c89e762a2bc5e4bbce30ca134d59f418a0c18a92fd8a9a1c756a"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"
