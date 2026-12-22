@@ -1,4 +1,4 @@
-name = "hex"
+name = "mcserver"
 author = "blocktree"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,10 +6,8 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
+hash = "470d7ccfca45c433aa50cacdde5ebae129c4746ba94e4aa68c7c68e0d817e505"
 
 [versions]
 fabric = "0.20.1"
 minecraft = "1.21.1"
-
-[options]
-no-internal-hashes = true
