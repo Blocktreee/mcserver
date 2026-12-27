@@ -65,6 +65,10 @@ file = "config/xaero/world-map/client.cfg"
 hash = "5becce9b6f4a7c83c4ffd6568562b81f613f14b9ea0455981478e42eb1aef1f5"
 
 [[files]]
+file = "figura/cache/permissions.nbt"
+hash = "bd92b5d2d544fb8905ac3c012454796dd694abc9ed4dbec99f64eb2d892d5468"
+
+[[files]]
 file = "mods/HexParty.pw.toml"
 hash = "4e06377f6d2b8df335b51e22f8da6b2e75a6854ddd4b1da1e98a0422cdc1788a"
 metafile = true
