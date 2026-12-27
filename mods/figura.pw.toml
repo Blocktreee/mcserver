@@ -1,8 +1,13 @@
-name = "figura"
-filename = "figura-0.1.5-dev-fsb1.21.1-neoforge-mc.jar"
-side = "both"
+name = "Figura"
+filename = "figura-0.1.6+1.21.1-fabric-mc.jar"
+side = "client"
 
 [download]
-url = "https://cdn.discordapp.com/attachments/1129811275380162730/1547297061538365560/figura-0.1.5-dev-fsb1.21.1-neoforge-mc.jar?ex=6b314a2e&is=6b2ff8ae&hm=d701d8c4d4923cc112a557a0a38cd47a4584c9dab63b2097b87dbe1431be1dba&"
-hash-format = "sha256"
-hash = "8cca392a34302c1761afa234c55bab4a3ab8ac16f7a600c69d72606a76cd2b45"
+url = "https://cdn.modrinth.com/data/s9gIPDom/versions/ugF3NunW/figura-0.1.6%2B1.21.1-fabric-mc.jar"
+hash-format = "sha512"
+hash = "d0e12e2cc12868482541f4561ece41af578ead3c8cdcfda15926dff51267f23c7f67495f3a60ea34555dbb759073ce2e7736a86bbd753d986076ee3c132a56ab"
+
+[update]
+[update.modrinth]
+mod-id = "s9gIPDom"
+version = "ugF3NunW"
