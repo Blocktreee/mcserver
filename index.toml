@@ -239,11 +239,6 @@ hash = "63b8bf036323af8869b0da4672968c4644fb8069be10a3480d8505e007cf4b58"
 metafile = true
 
 [[files]]
-file = "mods/cultural-delights.pw.toml"
-hash = "5793d04f929e46848bc96078c15614116bc41df30eb7d7c2c0fb19428f6411bd"
-metafile = true
-
-[[files]]
 file = "mods/cynosure.pw.toml"
 hash = "812aadcff9d258a88d6d2eea0ad4e68180a31702a721de13fac81190d53ac663"
 metafile = true
