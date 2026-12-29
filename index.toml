@@ -239,6 +239,11 @@ hash = "63b8bf036323af8869b0da4672968c4644fb8069be10a3480d8505e007cf4b58"
 metafile = true
 
 [[files]]
+file = "mods/cultural-delights.pw.toml"
+hash = "5793d04f929e46848bc96078c15614116bc41df30eb7d7c2c0fb19428f6411bd"
+metafile = true
+
+[[files]]
 file = "mods/cynosure.pw.toml"
 hash = "812aadcff9d258a88d6d2eea0ad4e68180a31702a721de13fac81190d53ac663"
 metafile = true
@@ -403,6 +408,16 @@ hash = "9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682"
 metafile = true
 
 [[files]]
+file = "mods/immersive-melodies.pw.toml"
+hash = "bc48378fa5919ed4a38bc549cf006514857d865ebc1239ed2a7fa205ebcdcede"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings.pw.toml"
+hash = "d8f9f1141924a277858121b95eccfdc40b14fabd387abbc820af9de27a534d53"
+metafile = true
+
+[[files]]
 file = "mods/inline.pw.toml"
 hash = "5564eb9e3b9a1f1f38cb4e57573559fefd7f9b68804a2cc5380d39dfeaf51b41"
 metafile = true
@@ -510,6 +525,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "8c4fbecc7c5866a4ef498106e95041c7af42f6bc2316ce1fac4eb9c74b70d143"
+metafile = true
+
+[[files]]
+file = "mods/more-delight.pw.toml"
+hash = "c3e74ba92df17c5fbdb21c4d2418e1296dc579049f060bd0fb5e8604bf9556ac"
 metafile = true
 
 [[files]]
@@ -643,6 +663,11 @@ hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
+file = "mods/rustic-delight.pw.toml"
+hash = "e87d8d41e34f2ea2f4b3a38687d907af75c35344277b51e89f313bd72c66921c"
+metafile = true
+
+[[files]]
 file = "mods/sable-fabric.pw.toml"
 hash = "5844ccb2fe864c2654b7616ed73944c4702841050f9eae36b7ebaaad4ee75f0a"
 metafile = true
@@ -693,6 +718,11 @@ hash = "9bdd041fb29ab003ef5bb1f0ba53516847e32e3010a3fce247f743fc98e08a6b"
 metafile = true
 
 [[files]]
+file = "mods/spicy-delight.pw.toml"
+hash = "21ab30ed6e0f64229a4dd70ac3fc02cef9d6033c32ae7ce70b635ab91b8065ae"
+metafile = true
+
+[[files]]
 file = "mods/stackdeobf.pw.toml"
 hash = "b97b297fab12e137c58874ae776402cfa29374c8ff50c9f18ef27442b65336e6"
 metafile = true
@@ -739,6 +769,11 @@ metafile = true
 [[files]]
 file = "mods/unloaded-activity.pw.toml"
 hash = "279b43d61ab9298c0dde93fc657986dba7e62e1328db384c268c8e4c395550b3"
+metafile = true
+
+[[files]]
+file = "mods/vegan-delight.pw.toml"
+hash = "30e9d3deb620ee917db50a6903a0fb2ab9bf0ce09ffe661b0818ec062115095d"
 metafile = true
 
 [[files]]

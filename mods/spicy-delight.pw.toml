@@ -1,0 +1,13 @@
+name = "Spicy Delight"
+filename = "spicydelight-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lQ2OJrJE/versions/14aFPyzt/spicydelight-1.0.0.jar"
+hash-format = "sha512"
+hash = "f2973c1a3ae79a76ada31486550604e2fcd04bf034fa2110d93ccef6275a0af71e260ad2a37d1ccf621e81058a95432220708736e02ece00a46287bba93f7eee"
+
+[update]
+[update.modrinth]
+mod-id = "lQ2OJrJE"
+version = "14aFPyzt"
