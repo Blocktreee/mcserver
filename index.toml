@@ -364,6 +364,11 @@ hash = "7da1c82cc80c1b3c52591fd7367ba0a9b9a5866bbaf1635e9410064f34cb0866"
 metafile = true
 
 [[files]]
+file = "mods/fluidloggable.pw.toml"
+hash = "5aeac62abfd2858ab39be165c2756be77bb150ac1a6149626103b58be3231a74"
+metafile = true
+
+[[files]]
 file = "mods/flywheel.pw.toml"
 hash = "9fbc1c00233b80abbcaf65f060588c8838dc5046dafceba7a4a00114e6a72210"
 metafile = true
