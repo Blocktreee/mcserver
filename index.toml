@@ -558,11 +558,6 @@ hash = "537bdd1937193d94cf47f2232e2b38357415e5af8c950d97661b3ae881adbb4e"
 metafile = true
 
 [[files]]
-file = "mods/nnp-fluidlogging.pw.toml"
-hash = "998a83c3699e0e62f29022fd2dfa8b1189030aab9f9c60f6838a48f7309e9939"
-metafile = true
-
-[[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "f3c5cb21ff2e78c7e8cdbd14d1535e6edd464d5a436dbfa4e60b8ea91374674d"
 metafile = true
