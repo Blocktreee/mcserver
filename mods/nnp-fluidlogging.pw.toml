@@ -1,0 +1,13 @@
+name = "NNP Fluidlogging"
+filename = "nnp_fluidlogging-1.21.1-0.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b46140f13ea952200a895dbbd70f094295d54e57"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9428778
+project-id = 1522172
